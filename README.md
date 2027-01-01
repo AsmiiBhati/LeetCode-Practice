@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AsmiiBhati/LeetCode-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/AsmiiBhati/LeetCode-Practice/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/AsmiiBhati/LeetCode-Practice/tree/master/0278-first-bad-version) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -136,4 +137,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/AsmiiBhati/LeetCode-Practice/tree/master/0509-fibonacci-number) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AsmiiBhati/LeetCode-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
